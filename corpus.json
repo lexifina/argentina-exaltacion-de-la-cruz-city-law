@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/exaltacion-de-la-cruz/acts",
+ "path": "argentina/buenos-aires/exaltacion-de-la-cruz/acts",
+ "acts": 195,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Exaltación de la Cruz (SIBOM)",
+ "name": "Exaltación de la Cruz",
+ "code": "AR-B-EXALTACION-DE-LA-CRUZ",
+ "language": "es",
+ "coverage": "195 acts, 195 dated versions from 2018-06-19 to 2026-11-04; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-06-19",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Exaltación de la Cruz (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
